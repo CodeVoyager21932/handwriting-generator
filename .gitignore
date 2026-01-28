@@ -1,0 +1,68 @@
+# ═══════════════════════════════════════════════════════════
+# 环境与编辑器
+# ═══════════════════════════════════════════════════════════
+.history
+.vscode/*
+!.vscode/tasks.json
+.env
+venv/
+env/
+.venv/
+
+# ═══════════════════════════════════════════════════════════
+# Python 缓存与生成物
+# ═══════════════════════════════════════════════════════════
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ═══════════════════════════════════════════════════════════
+# 测试缓存
+# ═══════════════════════════════════════════════════════════
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+.tox/
+
+# ═══════════════════════════════════════════════════════════
+# Node.js
+# ═══════════════════════════════════════════════════════════
+node_modules/
+
+# ═══════════════════════════════════════════════════════════
+# 运行时产物与临时文件
+# ═══════════════════════════════════════════════════════════
+*.log
+*.pdf
+backend/flask_session/
+backend/output/
+backend/temp/*
+!backend/temp/.gitkeep
+backend/logs/*
+!backend/logs/.gitkeep
+
+# ═══════════════════════════════════════════════════════════
+# 项目特定忽略
+# ═══════════════════════════════════════════════════════════
+backend/notebook*.jpg
+backend/A4本子.jpg
+backend/textfileprocess/*
+!backend/textfileprocess/.gitkeep
+backend/imagefileprocess/*
+!backend/imagefileprocess/.gitkeep
+pandoc-*-windows-x86_64.msi
+
+# 历史遗留（保持兼容）
+env-handwrite
+hand-write
+原始handwrite.py
+测试.txt
+ignore_rm.bat
+backend/pyproject2.toml
